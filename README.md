@@ -1,5 +1,5 @@
-# BLGP
-**BLGP**：Bridging the Programming Language Gap: Constructing a Multilingual Shared Code Vector Space through AST Unification and Graph Matching
+# BPLG
+**BPLG**：Bridging the Programming Language Gap: Constructing a Multilingual Shared Code Vector Space through AST Unification and Graph Matching
 
 This repository contains the implementation of our work on bridging the programming language gap through **AST unification** and **graph matching networks (GMN)**.  
 It supports **code clone detection** and **cross-language code retrieval**.
